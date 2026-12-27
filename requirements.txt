@@ -13,3 +13,4 @@ soupsieve==4.1.5
 typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.1
+requests
